@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-    --primary-color: #3498db;
+    --primary-color: #eb0c74;
     --bg-color: #f6f7fb;
     --gray-1: #e5e5e5;
     --gray-2: #d1d1d1;
@@ -54,14 +54,14 @@ body {
 }
 
 .progress {
-    background-color: var(--gray-1);
+    background-color: var(--primary-color);
     position: absolute;
     top: 50%;
     left: 0;
     height: 4px;
     width: 0%;
     transform: translateY(-50%);
-    transition: width 0.4s ease;
+    transition: width 600ms ease;
     z-index: -1;
 }
 
@@ -81,12 +81,17 @@ body {
     border: 3px solid var(--primary-color);
     color: var(--primary-color);
     font-weight: bold;
+    box-shadow: 0 0 10px rgba(235, 12, 116, 0.3);
+    transition: border 100ms ease,
+        color 100ms ease,
+        box-shadow 500ms ease;
+
 }
 
 .btn {
     background-color: var(--primary-color);
     color: var(--white-normal);
-    border: none;
+    border: 0;
     padding: 10px 20px;
     cursor: pointer;
     padding: 8px 30px;
